@@ -1,3 +1,6 @@
+name kalkidan asdesach 
+id: ugr/5481/16
+4th year software stream 
 # Estimating Software Ticket Resolution Time
 
 Lab project comparing linear, polynomial, Ridge and Lasso regression for predicting how long a software support ticket takes to resolve. The dataset is **synthetic**, so the goal is to practise model selection, error metrics, regularization and a reliable evaluation workflow, not to describe a real organisation.
